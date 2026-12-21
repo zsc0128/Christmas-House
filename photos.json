@@ -1,0 +1,26 @@
+{
+  "total": 20,
+  "note": "相框槽位清单：idx 对应场景里的 PhotoAnchor_XX；把照片放进 photos/ 后用同名文件覆盖即可替换。blank=true 的是留给以后的照片（13–20）。",
+  "slots": [
+    { "idx": 1,  "file": "photos/04.jpg",     "aspect": "4:3", "place": "客厅 · 壁炉上方",   "caption": "傍晚的风里，你侧过脸的样子。" },
+    { "idx": 2,  "file": "photos/10.jpg",     "aspect": "3:4", "place": "客厅 · 壁炉台左",   "caption": "泡泡袖、白墙，干干净净的好看。" },
+    { "idx": 3,  "file": "photos/06.jpg",     "aspect": "3:4", "place": "客厅 · 壁炉台右",   "caption": "猫耳朵和小虎牙，Sweet 本人。" },
+    { "idx": 4,  "file": "photos/02.jpg",     "aspect": "3:4", "place": "客厅 · 阅读角左",   "caption": "花丛边蹲下来的你，比花还好看。" },
+    { "idx": 5,  "file": "photos/12.jpg",     "aspect": "4:3", "place": "客厅 · 阅读角右",   "caption": "离镜头这么近，也离我心里这么近。" },
+    { "idx": 6,  "file": "photos/07.jpg",     "aspect": "3:4", "place": "餐厅 · 右墙中柱",   "caption": "书架前比个耶，还偷偷眨了一只眼。" },
+    { "idx": 7,  "file": "photos/09.jpg",     "aspect": "3:4", "place": "餐厅 · 右墙中柱",   "caption": "举着薯片笑得那么开心，可爱加倍。" },
+    { "idx": 8,  "file": "photos/01_rot.jpg", "aspect": "4:3", "place": "餐厅 · 隔墙",       "caption": "围着围巾、戴着眼镜，怎么看都看不够。" },
+    { "idx": 9,  "file": "photos/05.jpg",     "aspect": "3:4", "place": "餐厅 · 隔墙靠窗",   "caption": "头盔、小狗，还有笑得软软的你。" },
+    { "idx": 10, "file": "photos/03_rot.jpg", "aspect": "4:3", "place": "卧室 · 床头上方",   "caption": "凑这么近，是想让我心跳快一点吗？" },
+    { "idx": 11, "file": "photos/08.jpg",     "aspect": "3:4", "place": "卧室 · 左墙",       "caption": "一只戴眼镜的小猫，胡须都翘起来了。" },
+    { "idx": 12, "file": "photos/11.jpg",     "aspect": "3:4", "place": "卧室 · 前墙",       "caption": "阳光落在你脸上，我看了好久。" },
+    { "idx": 13, "file": "photos/13.jpg",     "aspect": "3:4", "place": "书房 · 书桌上方",   "caption": "留给以后的一张照片 · 把 13.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 14, "file": "photos/14.jpg",     "aspect": "4:3", "place": "书房 · 隔墙",       "caption": "留给以后的一张照片 · 把 14.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 15, "file": "photos/15.jpg",     "aspect": "3:4", "place": "门厅 · 侧墙",       "caption": "留给以后的一张照片 · 把 15.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 16, "file": "photos/16.jpg",     "aspect": "3:4", "place": "客厅 · 前墙",       "caption": "留给以后的一张照片 · 把 16.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 17, "file": "photos/17.jpg",     "aspect": "3:4", "place": "餐厅 · 前墙",       "caption": "留给以后的一张照片 · 把 17.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 18, "file": "photos/18.jpg",     "aspect": "3:4", "place": "阁楼 · 走廊拱墙右", "caption": "留给以后的一张照片 · 把 18.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 19, "file": "photos/19.jpg",     "aspect": "4:3", "place": "阁楼 · 走廊拱墙左", "caption": "留给以后的一张照片 · 把 19.jpg 放进 photos/ 就能替换", "blank": true },
+    { "idx": 20, "file": "photos/20.jpg",     "aspect": "3:4", "place": "阁楼 · 走廊尽头",   "caption": "留给以后的一张照片 · 把 20.jpg 放进 photos/ 就能替换", "blank": true }
+  ]
+}
